@@ -1,0 +1,22 @@
+# Build artifacts do firmware (STM32CubeIDE)
+firmware/Debug/
+firmware/Release/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
