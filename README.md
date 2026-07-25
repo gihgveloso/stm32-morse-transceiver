@@ -218,19 +218,18 @@ Os testes rodam sem nenhum hardware físico, usando `FakeSerial` como stub.
 ## Estrutura do Repositório
 
 ```
-trabalho_final_semb/
+stm32-morse-transceiver/
 ├── firmware/                    # Projeto STM32CubeIDE
 │   ├── Core/Src/main.c          # Lógica de TX (buzzer) e RX acústico (sensor)
 │   ├── Core/Inc/main.h          # Defines de pinos e protótipos
 │   ├── USB_DEVICE/              # Middleware USB CDC
 │   ├── Drivers/                 # STM32F4xx HAL + CMSIS
 │   └── semb-morse.ioc           # Configuração CubeMX
-├── pc-app/                      # Aplicação Python
-│   ├── app_gui.py
-│   ├── morse_translator.py
-│   ├── serial_link.py
-│   └── tests/
-└── Plano Projeto Morse STM32.pdf
+└── pc-app/                      # Aplicação Python
+    ├── app_gui.py
+    ├── morse_translator.py
+    ├── serial_link.py
+    └── tests/
 ```
 
 ---
